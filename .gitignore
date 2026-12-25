@@ -1,0 +1,22 @@
+/raid-exporter
+*.exe
+*.test
+*.out
+/dist/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+credentials.json
+secrets/

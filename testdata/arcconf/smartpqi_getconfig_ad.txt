@@ -1,0 +1,169 @@
+Controllers found: 1
+----------------------------------------------------------------------
+Controller information
+----------------------------------------------------------------------
+   Controller Status                          : Optimal
+   Controller Mode                            : RAID (Hide RAW)
+   Channel description                        : SCSI
+   Controller Model                           : INSPUR PM8204-2GB
+   Vendor ID                                  : 0x9005
+   Device ID                                  : 0x028F
+   Subsystem Vendor ID                        : 0x1BD4
+   Subsystem Device ID                        : 0x004B
+   Controller Serial Number                   : CTRLSERIAL0001
+   Controller World Wide Name                 : 5000000000000001
+   Physical Slot                              : 1
+   Negotiated PCIe Data Rate                  : PCIe 3.0 x8(7880 MB/s)
+   PCI Address (Domain:Bus:Device:Function)   : 0:71:0:0
+   Number of Ports                            : 2
+   Internal Port Count                        : 2
+   External Port Count                        : 0
+   Defunct disk drive count                   : 0
+   NCQ status                                 : Enabled
+   Queue Depth                                : Automatic
+   Monitor and Performance Delay              : 60 minutes
+   Elevator Sort                              : Enabled
+   Degraded Mode Performance Optimization     : Disabled
+   Latency                                    : Disabled
+   Post Prompt Timeout                        : 0 seconds
+   Boot Controller                            : False
+   Primary Boot Volume                        : None
+   Secondary Boot Volume                      : None
+   Driver Name                                : smartpqi
+   Driver Supports SSD I/O Bypass             : Yes
+   NVMe Supported                             : No
+   NVMe Configuration Supported               : No
+   Manufacturing Part Number                  : Not Applicable
+   Manufacturing Spare Part Number            : Not Applicable
+   Manufacturing Wellness Log                 : Not Applicable
+   Manufacturing SKU Number                   : Not Applicable
+   Manufacturing Model                        : Not Applicable
+   NVRAM Checksum Status                      : Passed
+   Sanitize Lock Setting                      : None
+   Expander Minimum Scan Duration             : 0 seconds
+   Expander Scan Time-out                     : 120 seconds
+   Reboot Required Reasons                    : Not Available
+   -------------------------------------------------------------------
+   Power Settings                             
+   -------------------------------------------------------------------
+   Power Consumption                          : Not Available
+   Current Power Mode                         : Maximum Performance
+   Pending Power Mode                         : Not Applicable
+   Survival Mode                              : Disabled
+   -------------------------------------------------------------------
+   Cache Properties                           
+   -------------------------------------------------------------------
+   Cache Status                               : Not Configured
+   Cache Serial Number                        : Not Applicable
+   Cache memory                               : 1808 MB
+   Read Cache Percentage                      : Not Applicable
+   Write Cache Percentage                     : Not Applicable
+   No-Battery Write Cache                     : Disabled
+   Wait for Cache Room                        : Disabled
+   Write Cache Bypass Threshold Size          : 1040 KB
+   -------------------------------------------------------------------
+   Green Backup Information                   
+   -------------------------------------------------------------------
+   Backup Power Status                        : No Battery Connected
+   Battery/Capacitor Pack Count               : 0
+   Hardware Error                             : No Error
+   Power Type                                 : Supercap
+   Current Temperature                        : Not Applicable
+   Maximum Temperature                        : Not Applicable
+   Threshold Temperature                      : Not Applicable
+   Voltage                                    : Not Applicable
+   Maximum Voltage                            : Not Applicable
+   Current                                    : Not Applicable
+   Health Status                              : Not Applicable
+   Relative Charge                            : Not Applicable
+   -------------------------------------------------------------------
+   Physical Drive Write Cache Policy Information
+   -------------------------------------------------------------------
+   Configured Drives                          : Default
+   Unconfigured Drives                        : Default
+   HBA Drives                                 : Default
+   -------------------------------------------------------------------
+   maxCache Properties                        
+   -------------------------------------------------------------------
+   maxCache Version                           : 4
+   maxCache RAID5 WriteBack Enabled           : Enabled
+   -------------------------------------------------------------------
+   RAID Properties                            
+   -------------------------------------------------------------------
+   Logical devices/Failed/Degraded            : 1/0/0
+   Spare Activation Mode                      : Failure
+   Background consistency check               : Idle
+   Consistency Check Delay                    : 3 seconds
+   Parallel Consistency Check Supported       : Enabled
+   Parallel Consistency Check Count           : 1
+   Inconsistency Repair Policy                : Disabled
+   Consistency Check Inconsistency Notify     : Disabled
+   Rebuild Priority                           : High
+   Expand Priority                            : Medium
+   -------------------------------------------------------------------
+   Controller Version Information             
+   -------------------------------------------------------------------
+   Firmware                                   : 5.32
+   Driver                                     : Linux 2.1.24-046
+   Hardware Revision                          : B
+   Hardware Minor Revision                    : Not Available
+   SEEPROM Version                            : 2
+   CPLD Revision                              : 12
+   -------------------------------------------------------------------
+   SED Encryption Properties
+   -------------------------------------------------------------------
+   SED Encryption                             : Off
+   Key Mode                                   : None
+   SED Encryption Status                      : Not Applicable
+   SED Operation In Progress                  : Not Applicable
+   Master Key Identifier                      : Not Applicable
+   SED Controller Password Status             : Not Configured
+   Countdown Timer                            : Not Applicable
+   Attempts Left                              : Not Applicable
+   -------------------------------------------------------------------
+   Out Of Band Interface Settings             
+   -------------------------------------------------------------------
+   OOB Interface                              : MCTP
+   Pending OOB Interface                      : MCTP
+   I2C Address                                : 0xDE
+   Pending I2C Address                        : 0xDE
+   -------------------------------------------------------------------
+   PBSI                                       
+   -------------------------------------------------------------------
+   I2C Clock Speed                            : Not Applicable
+   I2C Clock Stretching                       : Not Applicable
+   Pending I2C Clock Speed                    : Not Applicable
+   Pending I2C Clock Stretching               : Not Applicable
+   -------------------------------------------------------------------
+   MCTP                                       
+   -------------------------------------------------------------------
+   SMBus Device Type                          : Default
+   SMBus Channel                              : Enabled
+   Static EIDs Use On Initialization          : Enabled
+   VDM Notification                           : Enabled
+   Pending SMBus Device Type                  : Default
+   Pending SMBus Channel                      : Enabled
+   Pending Static EIDs Use On Initialization  : Enabled
+   Pending VDM Notification                   : Enabled
+   -------------------------------------------------------------------
+   Connector information                      
+   -------------------------------------------------------------------
+   Connector #0                               
+      Connector name                          : CN0
+      Connection Number                       : 0
+      Functional Mode                         : RAID (Hide RAW)
+      Connector Location                      : Internal
+      SAS Address                             : 5000000000000001
+
+
+   Connector #1                               
+      Connector name                          : CN1
+      Connection Number                       : 1
+      Functional Mode                         : RAID (Hide RAW)
+      Connector Location                      : Internal
+      SAS Address                             : 5000000000000002
+
+
+
+
+Command completed successfully.

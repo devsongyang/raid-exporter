@@ -1,0 +1,29 @@
+Controllers found: 1
+----------------------------------------------------------------------
+Controller information
+----------------------------------------------------------------------
+   Controller Status                        : Optimal
+   Controller Model                         : Adaptec SmartPQI 3252-8i
+   Firmware                                 : 2.93
+   Battery/Backup Status                    : N/A
+----------------------------------------------------------------------
+Logical device information
+----------------------------------------------------------------------
+Logical device number 0
+   Logical device name                      : SYSTEM
+   RAID level                               : 1
+   Status of logical device                 : Optimal
+   Size                                     : 558375 MB
+----------------------------------------------------------------------
+Physical device information
+----------------------------------------------------------------------
+Device #0
+   Device is a Hard drive
+   State                                    : Online
+   Reported Channel,Device(T:L)             : 0,0
+   Total Size                               : 600000 MB
+Device #1
+   Device is a Hard drive
+   State                                    : Online
+   Reported Channel,Device(T:L)             : 0,1
+   Total Size                               : 600000 MB

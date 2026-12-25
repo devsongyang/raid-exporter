@@ -1,0 +1,175 @@
+Controllers found: 1
+----------------------------------------------------------------------
+Physical Device information
+----------------------------------------------------------------------
+   Channel #0:
+      Device #0
+         Device is a Hard drive
+         State                                : Online
+         Drive has stale RIS data             : False
+         Block Size                           : 512 Bytes
+         Physical Block Size                  : 4K Bytes
+         Transfer Speed                       : SATA 6.0 Gb/s
+         Reported Channel,Device(T:L)         : 0,0(0:0)
+         Reported Location                    : Direct Attached, Slot 0(Connector 0:CN0)
+         Array                                : 0
+         Vendor                               : ATA
+         Model                                : SAMSUNG MZ7LH960HAJR-00005
+         Firmware                             : HXT7404Q
+         Serial number                        : DISKSERIAL0001
+         World-wide name                      : 5000000000000012
+         Reserved Size                        : 32768 KB
+         Used Size                            : 915683 MB
+         Unused Size                          : 0 MB
+         Total Size                           : 915715 MB
+         Write Cache                          : Disabled (write-through)
+         S.M.A.R.T.                           : No
+         S.M.A.R.T. warnings                  : 0
+         SSD                                  : Yes
+         NCQ supported                        : Supported
+         NCQ status                           : Enabled
+         Boot Type                            : None
+         Current Temperature                  : 26 deg C
+         Maximum Temperature                  : 38 deg C
+         Threshold Temperature                : 70 deg C
+         PHY Count                            : 1
+         Drive Configuration Type             : Data
+         Drive Exposed to OS                  : False
+         Sanitize Erase Support               : True
+         Sanitize Lock Freeze Support         : True
+         Sanitize Lock Anti-Freeze Support    : True
+         Sanitize Lock Setting                : None
+         Power On Hours                       : 39580
+         Usage Remaining                      : 96 percent
+         Estimated Life Remaining             : 39580 day(s)
+         SSD Smart Trip Wearout               : False
+         56 Day Warning Present               : False
+         Drive Unique ID                      : 0000000000000001
+         Drive SKU Number                     : Not Applicable
+         Drive Part Number                    : Not Applicable
+         Last Failure Reason                  : Hot Removed
+      ----------------------------------------------------------------
+      Device Phy Information                  
+      ----------------------------------------------------------------
+         Phy #0
+            Negotiated Physical Link Rate     : 6 Gbps 
+            Negotiated Logical Link Rate      : 6 Gbps 
+            Maximum Link Rate                 : 6 Gbps 
+
+      ----------------------------------------------------------------
+      Device Error Counters                   
+      ----------------------------------------------------------------
+         Aborted Commands                     : 0
+         Bad Target Errors                    : 0
+         Ecc Recovered Read Errors            : 0
+         Failed Read Recovers                 : 0
+         Failed Write Recovers                : 0
+         Format Errors                        : 0
+         Hardware Errors                      : 0
+         Hard Read Errors                     : 0
+         Hard Write Errors                    : 0
+         Hot Plug Count                       : 1
+         Media Failures                       : 0
+         Not Ready Errors                     : 0
+         Other Time Out Errors                : 0
+         Predictive Failures                  : 0
+         Retry Recovered Read Errors          : 0
+         Retry Recovered Write Errors         : 0
+         Scsi Bus Faults                      : 0
+         Sectors Reads                        : 30498294209
+         Sectors Written                      : 232779783923
+         Service Hours                        : 37023
+
+      Device #1
+         Device is a Hard drive
+         State                                : Online
+         Drive has stale RIS data             : False
+         Block Size                           : 512 Bytes
+         Physical Block Size                  : 4K Bytes
+         Transfer Speed                       : SATA 6.0 Gb/s
+         Reported Channel,Device(T:L)         : 0,1(1:0)
+         Reported Location                    : Direct Attached, Slot 1(Connector 0:CN0)
+         Array                                : 0
+         Vendor                               : ATA
+         Model                                : SAMSUNG MZ7LH960HAJR-00005
+         Firmware                             : HXT7904Q
+         Serial number                        : DISKSERIAL0002
+         World-wide name                      : 5000000000000014
+         Reserved Size                        : 32768 KB
+         Used Size                            : 915683 MB
+         Unused Size                          : 0 MB
+         Total Size                           : 915715 MB
+         Write Cache                          : Disabled (write-through)
+         S.M.A.R.T.                           : No
+         S.M.A.R.T. warnings                  : 0
+         SSD                                  : Yes
+         NCQ supported                        : Supported
+         NCQ status                           : Enabled
+         Boot Type                            : None
+         Current Temperature                  : 26 deg C
+         Maximum Temperature                  : 47 deg C
+         Threshold Temperature                : 70 deg C
+         PHY Count                            : 1
+         Drive Configuration Type             : Data
+         Drive Exposed to OS                  : False
+         Sanitize Erase Support               : True
+         Sanitize Lock Freeze Support         : True
+         Sanitize Lock Anti-Freeze Support    : True
+         Sanitize Lock Setting                : None
+         Power On Hours                       : 30131
+         Usage Remaining                      : 98 percent
+         Estimated Life Remaining             : 61517 day(s)
+         SSD Smart Trip Wearout               : False
+         56 Day Warning Present               : False
+         Drive Unique ID                      : 0000000000000002
+         Drive SKU Number                     : Not Applicable
+         Drive Part Number                    : Not Applicable
+         Last Failure Reason                  : No Failure
+      ----------------------------------------------------------------
+      Device Phy Information                  
+      ----------------------------------------------------------------
+         Phy #0
+            Negotiated Physical Link Rate     : 6 Gbps 
+            Negotiated Logical Link Rate      : 6 Gbps 
+            Maximum Link Rate                 : 6 Gbps 
+
+      ----------------------------------------------------------------
+      Device Error Counters                   
+      ----------------------------------------------------------------
+         Aborted Commands                     : 0
+         Bad Target Errors                    : 0
+         Ecc Recovered Read Errors            : 0
+         Failed Read Recovers                 : 0
+         Failed Write Recovers                : 0
+         Format Errors                        : 0
+         Hardware Errors                      : 0
+         Hard Read Errors                     : 0
+         Hard Write Errors                    : 0
+         Hot Plug Count                       : 0
+         Media Failures                       : 0
+         Not Ready Errors                     : 0
+         Other Time Out Errors                : 0
+         Predictive Failures                  : 0
+         Retry Recovered Read Errors          : 0
+         Retry Recovered Write Errors         : 0
+         Scsi Bus Faults                      : 0
+         Sectors Reads                        : 31905523640
+         Sectors Written                      : 229867254979
+         Service Hours                        : 29612
+
+   Channel #2:
+      Device #0
+         Device is an Enclosure Services Device
+         Reported Channel,Device(T:L)         : 2,0(0:0)
+         Enclosure ID                         : 0
+         Enclosure Logical Identifier         : 5000000000000003
+         Type                                 : SES2
+         Vendor                               : INSPUR  
+         Model                                : Virtual SGPIO
+         Firmware                             : 5.32
+         Status of Enclosure Services Device
+            Speaker status                    : Not Available
+
+
+
+Command completed successfully.

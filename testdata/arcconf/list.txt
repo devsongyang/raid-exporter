@@ -1,0 +1,17 @@
+Controllers found: 1
+----------------------------------------------------------------------
+Controller information
+----------------------------------------------------------------------
+   Controller Status                        : Optimal
+   Controller Mode                          : RAID (Hide RAW)
+   Channel description                      : SCSI
+   Controller Model                         : Adaptec SmartPQI 3252-8i
+   Controller Serial Number                 : 7A12B34C
+   Installed memory                         : 2048 MB
+   Copyback                                 : Disabled
+   Drive write cache                        : Disabled
+   Total cache size                         : 2048 MB
+   No-Battery Write Cache                   : Disabled
+   Cache Status                             : Not Configured
+   Battery/Backup unit                      : N/A
+----------------------------------------------------------------------

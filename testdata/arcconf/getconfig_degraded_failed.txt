@@ -1,0 +1,51 @@
+Controllers found: 1
+----------------------------------------------------------------------
+Controller information
+----------------------------------------------------------------------
+   Controller Status                        : Optimal
+   Controller Model                         : Adaptec SmartRAID 3154-8i
+   Firmware                                 : 3.01
+   Backup Unit Status                       : Optimal
+----------------------------------------------------------------------
+Logical device information
+----------------------------------------------------------------------
+Logical device number 0
+   Logical device name                      : DATA
+   RAID level                               : 5
+   Status of logical device                 : Degraded
+   Size                                     : 4000000 MB
+Logical device number 1
+   Logical device name                      : OPT
+   RAID level                               : 1
+   Status of logical device                 : Optimal
+   Size                                     : 500000 MB
+----------------------------------------------------------------------
+Physical device information
+----------------------------------------------------------------------
+Device #0
+   Device is a Hard drive
+   State                                    : Online
+   Model                                    : HGST HUS726020AL
+   Serial number                            : K5G0ONLINE0
+   Reported Channel,Device(T:L)             : 1,0
+   Total Size                               : 2000000 MB
+Device #1
+   Device is a Hard drive
+   State                                    : Failed
+   Model                                    : ST2000NM0033
+   Serial number                            : Z4Z0FAIL01
+   Reported Channel,Device(T:L)             : 1,1
+   Total Size                               : 2000000 MB
+Device #2
+   Device is a Hard drive
+   State                                    : Rebuild
+   Model                                    : ST2000NM0033
+   Serial number                            : Z4Z0RBLD02
+   Reported Channel,Device(T:L)             : 1,2
+   Total Size                               : 2000000 MB
+Device #3
+   Device is a Hard drive
+   State                                    : Missing
+   Model                                    : ST2000NM0043
+   Reported Channel,Device(T:L)             : 1,3
+   Total Size                               : 0 MB

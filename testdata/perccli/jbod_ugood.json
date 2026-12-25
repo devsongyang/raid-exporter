@@ -1,0 +1,29 @@
+{
+  "Controllers": [
+    {
+      "Command Status": {"Controller": 0, "Status": "Success"},
+      "Response Data": {
+        "Basics": {"Controller": 0, "Model": "PERC H330 Adp"},
+        "Version": {"Firmware Version": "25.5.5.0005", "Firmware Package Build": "25.5.5.0005"},
+        "Status": {"Controller Status": "Optimal", "BBU Status": "N/A"},
+        "VD LIST": [
+          {"DG/VD": "0/0", "TYPE": "RAID1", "State": "Optl", "Size": "558.375 GB"}
+        ],
+        "PD LIST": [
+          {"EID:Slt": "32:0", "State": "Onln", "Med": "HDD", "Size": "558.375 GB"},
+          {"EID:Slt": "32:1", "State": "Onln", "Med": "HDD", "Size": "558.375 GB"},
+          {"EID:Slt": "32:2", "State": "JBOD", "Med": "HDD", "Size": "1.745 TB"},
+          {"EID:Slt": "32:3", "State": "JBOD", "Med": "HDD", "Size": "1.745 TB"},
+          {"EID:Slt": "32:4", "State": "JBOD", "Med": "HDD", "Size": "1.745 TB"},
+          {"EID:Slt": "32:5", "State": "JBOD", "Med": "HDD", "Size": "1.745 TB"},
+          {"EID:Slt": "32:6", "State": "JBOD", "Med": "HDD", "Size": "1.745 TB"},
+          {"EID:Slt": "32:7", "State": "JBOD", "Med": "HDD", "Size": "1.745 TB"},
+          {"EID:Slt": "32:8", "State": "JBOD", "Med": "HDD", "Size": "1.745 TB"},
+          {"EID:Slt": "32:9", "State": "JBOD", "Med": "HDD", "Size": "1.745 TB"},
+          {"EID:Slt": "32:10", "State": "UGood", "Med": "SSD", "Size": "446.625 GB"},
+          {"EID:Slt": "32:11", "State": "GHS", "Med": "HDD", "Size": "1.745 TB"}
+        ]
+      }
+    }
+  ]
+}

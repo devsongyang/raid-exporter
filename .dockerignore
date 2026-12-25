@@ -1,0 +1,9 @@
+.git
+.github
+docs
+**/*_test.go
+testdata
+*.md
+deploy
+docker-compose.yml
+.gitignore

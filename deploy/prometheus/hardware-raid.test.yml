@@ -1,0 +1,86 @@
+# Two hosts share controller/enclosure/slot/tool. The failed and missing
+# alerts must match on instance and job, keep value 1, and use only the
+# firing host's model, serial, and size.
+rule_files:
+  - hardware-raid.yml
+
+evaluation_interval: 1m
+
+tests:
+  - interval: 1m
+    input_series:
+      # node-04 enclosure 32 slot 12 is failed. node-03 has the same
+      # controller/enclosure/slot/tool and is online, with a different disk.
+      - series: 'raid_physical_disk_failed{instance="node-04",job="raid-exporter",controller="0",enclosure="32",slot="12",tool="perccli"}'
+        values: "1x10"
+      - series: 'raid_physical_disk_info{instance="node-04",job="raid-exporter",controller="0",enclosure="32",slot="12",media="HDD",state="UBUnsp",model="AL15SEB060NY",serial="W4A0SLOT12",size="0 KB",tool="perccli"}'
+        values: "1x10"
+      - series: 'raid_physical_disk_failed{instance="node-03",job="raid-exporter",controller="0",enclosure="32",slot="12",tool="perccli"}'
+        values: "0x10"
+      - series: 'raid_physical_disk_info{instance="node-03",job="raid-exporter",controller="0",enclosure="32",slot="12",media="HDD",state="Onln",model="ST2000NM0033",serial="Z4Z0OTHER",size="1.745 TB",tool="perccli"}'
+        values: "1x10"
+      # Same two hosts, slot 3: only node-04 is missing.
+      - series: 'raid_physical_disk_missing{instance="node-04",job="raid-exporter",controller="0",enclosure="32",slot="3",tool="perccli"}'
+        values: "1x10"
+      - series: 'raid_physical_disk_info{instance="node-04",job="raid-exporter",controller="0",enclosure="32",slot="3",media="HDD",state="Msng",model="AL15SEB060NY",serial="MSNG0603",size="558.375 GB",tool="perccli"}'
+        values: "1x10"
+      - series: 'raid_physical_disk_missing{instance="node-03",job="raid-exporter",controller="0",enclosure="32",slot="3",tool="perccli"}'
+        values: "0x10"
+      - series: 'raid_physical_disk_info{instance="node-03",job="raid-exporter",controller="0",enclosure="32",slot="3",media="HDD",state="Onln",model="ST2000NM0043",serial="STAYONLINE",size="1.745 TB",tool="perccli"}'
+        values: "1x10"
+      - series: 'raid_virtual_disk_degraded{instance="node-04",job="raid-exporter",controller="0",dg="0",vd="0",tool="perccli"}'
+        values: "0x10"
+      - series: 'raid_virtual_disk_offline{instance="node-04",job="raid-exporter",controller="0",dg="0",vd="0",tool="perccli"}'
+        values: "0x10"
+    promql_expr_test:
+      - expr: (raid_physical_disk_failed == 1) * on(instance, job, controller, enclosure, slot, tool) group_left(model, serial, size) raid_physical_disk_info
+        eval_time: 1m
+        exp_samples:
+          - labels: '{controller="0",enclosure="32",instance="node-04",job="raid-exporter",model="AL15SEB060NY",serial="W4A0SLOT12",size="0 KB",slot="12",tool="perccli"}'
+            value: 1
+      - expr: (raid_physical_disk_missing == 1) * on(instance, job, controller, enclosure, slot, tool) group_left(model, serial, size) raid_physical_disk_info
+        eval_time: 1m
+        exp_samples:
+          - labels: '{controller="0",enclosure="32",instance="node-04",job="raid-exporter",model="AL15SEB060NY",serial="MSNG0603",size="558.375 GB",slot="3",tool="perccli"}'
+            value: 1
+    alert_rule_test:
+      - eval_time: 5m
+        alertname: HardwareRAIDPhysicalDiskFailed
+        exp_alerts:
+          - exp_labels:
+              severity: critical
+              instance: node-04
+              job: raid-exporter
+              controller: "0"
+              enclosure: "32"
+              slot: "12"
+              tool: perccli
+              model: AL15SEB060NY
+              serial: W4A0SLOT12
+              size: "0 KB"
+            exp_annotations:
+              summary: "RAID physical disk failed on node-04"
+              description: "Controller 0 enclosure 32 slot 12 model=AL15SEB060NY serial=W4A0SLOT12 size=0 KB is failed or unusable (tool=perccli). Includes perccli UBad, Offln, Failed, UBUnsp (UBad Unsupported), UGUnsp, Foreign/Frgn, and shielded states (UGShld, CFShld, HSPShld, CBShld). JBOD, UGood, and hot spares do not match. Raw state is on raid_physical_disk_info."
+      - eval_time: 5m
+        alertname: HardwareRAIDPhysicalDiskMissing
+        exp_alerts:
+          - exp_labels:
+              severity: critical
+              instance: node-04
+              job: raid-exporter
+              controller: "0"
+              enclosure: "32"
+              slot: "3"
+              tool: perccli
+              model: AL15SEB060NY
+              serial: MSNG0603
+              size: "558.375 GB"
+            exp_annotations:
+              summary: "RAID physical disk missing on node-04"
+              description: "Controller 0 enclosure 32 slot 3 model=AL15SEB060NY serial=MSNG0603 size=558.375 GB is missing (tool=perccli). perccli reports this as Miss, Msng, or Missing."
+      - eval_time: 5m
+        alertname: HardwareRAIDVirtualDiskDegraded
+        exp_alerts: []
+      - eval_time: 5m
+        alertname: HardwareRAIDVirtualDiskOffline
+        exp_alerts: []

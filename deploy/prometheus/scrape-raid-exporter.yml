@@ -1,0 +1,16 @@
+scrape_configs:
+  - job_name: raid-exporter
+    metrics_path: /metrics
+    static_configs:
+      - targets:
+          - node-01:9641
+        labels:
+          instance: node-01
+      - targets:
+          - node-02:9641
+        labels:
+          instance: node-02
+      - targets:
+          - node-03:9641
+        labels:
+          instance: node-03
