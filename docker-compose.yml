@@ -1,0 +1,17 @@
+# Example: run raid-exporter with host vendor CLIs mounted read-only.
+# Do not ship perccli/storcli/arcconf inside the image.
+services:
+  raid-exporter:
+    image: ghcr.io/devsongyang/raid-exporter:latest
+    network_mode: host
+    # Vendor tools usually need elevated privileges to talk to the controller.
+    privileged: true
+    restart: unless-stopped
+    volumes:
+      - /opt/MegaRAID:/opt/MegaRAID:ro
+      - /usr/sbin:/usr/sbin:ro
+      - /usr/StorMan:/usr/StorMan:ro
+    command:
+      - --web.listen-address=0.0.0.0:9641
+      - --collector.min-interval=45s
+      - --collector.timeout=30s

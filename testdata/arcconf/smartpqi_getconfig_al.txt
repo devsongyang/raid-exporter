@@ -1,0 +1,412 @@
+Controllers found: 1
+----------------------------------------------------------------------
+Controller information
+----------------------------------------------------------------------
+   Controller Status                          : Optimal
+   Controller Mode                            : RAID (Hide RAW)
+   Channel description                        : SCSI
+   Controller Model                           : INSPUR PM8204-2GB
+   Vendor ID                                  : 0x9005
+   Device ID                                  : 0x028F
+   Subsystem Vendor ID                        : 0x1BD4
+   Subsystem Device ID                        : 0x004B
+   Controller Serial Number                   : CTRLSERIAL0001
+   Controller World Wide Name                 : 5000000000000001
+   Physical Slot                              : 1
+   Negotiated PCIe Data Rate                  : PCIe 3.0 x8(7880 MB/s)
+   PCI Address (Domain:Bus:Device:Function)   : 0:71:0:0
+   Number of Ports                            : 2
+   Internal Port Count                        : 2
+   External Port Count                        : 0
+   Defunct disk drive count                   : 0
+   NCQ status                                 : Enabled
+   Queue Depth                                : Automatic
+   Monitor and Performance Delay              : 60 minutes
+   Elevator Sort                              : Enabled
+   Degraded Mode Performance Optimization     : Disabled
+   Latency                                    : Disabled
+   Post Prompt Timeout                        : 0 seconds
+   Boot Controller                            : False
+   Primary Boot Volume                        : None
+   Secondary Boot Volume                      : None
+   Driver Name                                : smartpqi
+   Driver Supports SSD I/O Bypass             : Yes
+   NVMe Supported                             : No
+   NVMe Configuration Supported               : No
+   Manufacturing Part Number                  : Not Applicable
+   Manufacturing Spare Part Number            : Not Applicable
+   Manufacturing Wellness Log                 : Not Applicable
+   Manufacturing SKU Number                   : Not Applicable
+   Manufacturing Model                        : Not Applicable
+   NVRAM Checksum Status                      : Passed
+   Sanitize Lock Setting                      : None
+   Expander Minimum Scan Duration             : 0 seconds
+   Expander Scan Time-out                     : 120 seconds
+   Reboot Required Reasons                    : Not Available
+   -------------------------------------------------------------------
+   Power Settings                             
+   -------------------------------------------------------------------
+   Power Consumption                          : Not Available
+   Current Power Mode                         : Maximum Performance
+   Pending Power Mode                         : Not Applicable
+   Survival Mode                              : Disabled
+   -------------------------------------------------------------------
+   Cache Properties                           
+   -------------------------------------------------------------------
+   Cache Status                               : Not Configured
+   Cache Serial Number                        : Not Applicable
+   Cache memory                               : 1808 MB
+   Read Cache Percentage                      : Not Applicable
+   Write Cache Percentage                     : Not Applicable
+   No-Battery Write Cache                     : Disabled
+   Wait for Cache Room                        : Disabled
+   Write Cache Bypass Threshold Size          : 1040 KB
+   -------------------------------------------------------------------
+   Green Backup Information                   
+   -------------------------------------------------------------------
+   Backup Power Status                        : No Battery Connected
+   Battery/Capacitor Pack Count               : 0
+   Hardware Error                             : No Error
+   Power Type                                 : Supercap
+   Current Temperature                        : Not Applicable
+   Maximum Temperature                        : Not Applicable
+   Threshold Temperature                      : Not Applicable
+   Voltage                                    : Not Applicable
+   Maximum Voltage                            : Not Applicable
+   Current                                    : Not Applicable
+   Health Status                              : Not Applicable
+   Relative Charge                            : Not Applicable
+   -------------------------------------------------------------------
+   Physical Drive Write Cache Policy Information
+   -------------------------------------------------------------------
+   Configured Drives                          : Default
+   Unconfigured Drives                        : Default
+   HBA Drives                                 : Default
+   -------------------------------------------------------------------
+   maxCache Properties                        
+   -------------------------------------------------------------------
+   maxCache Version                           : 4
+   maxCache RAID5 WriteBack Enabled           : Enabled
+   -------------------------------------------------------------------
+   RAID Properties                            
+   -------------------------------------------------------------------
+   Logical devices/Failed/Degraded            : 1/0/0
+   Spare Activation Mode                      : Failure
+   Background consistency check               : Idle
+   Consistency Check Delay                    : 3 seconds
+   Parallel Consistency Check Supported       : Enabled
+   Parallel Consistency Check Count           : 1
+   Inconsistency Repair Policy                : Disabled
+   Consistency Check Inconsistency Notify     : Disabled
+   Rebuild Priority                           : High
+   Expand Priority                            : Medium
+   -------------------------------------------------------------------
+   Controller Version Information             
+   -------------------------------------------------------------------
+   Firmware                                   : 5.32
+   Driver                                     : Linux 2.1.24-046
+   Hardware Revision                          : B
+   Hardware Minor Revision                    : Not Available
+   SEEPROM Version                            : 2
+   CPLD Revision                              : 12
+   -------------------------------------------------------------------
+   SED Encryption Properties
+   -------------------------------------------------------------------
+   SED Encryption                             : Off
+   Key Mode                                   : None
+   SED Encryption Status                      : Not Applicable
+   SED Operation In Progress                  : Not Applicable
+   Master Key Identifier                      : Not Applicable
+   SED Controller Password Status             : Not Configured
+   Countdown Timer                            : Not Applicable
+   Attempts Left                              : Not Applicable
+   -------------------------------------------------------------------
+   Out Of Band Interface Settings             
+   -------------------------------------------------------------------
+   OOB Interface                              : MCTP
+   Pending OOB Interface                      : MCTP
+   I2C Address                                : 0xDE
+   Pending I2C Address                        : 0xDE
+   -------------------------------------------------------------------
+   PBSI                                       
+   -------------------------------------------------------------------
+   I2C Clock Speed                            : Not Applicable
+   I2C Clock Stretching                       : Not Applicable
+   Pending I2C Clock Speed                    : Not Applicable
+   Pending I2C Clock Stretching               : Not Applicable
+   -------------------------------------------------------------------
+   MCTP                                       
+   -------------------------------------------------------------------
+   SMBus Device Type                          : Default
+   SMBus Channel                              : Enabled
+   Static EIDs Use On Initialization          : Enabled
+   VDM Notification                           : Enabled
+   Pending SMBus Device Type                  : Default
+   Pending SMBus Channel                      : Enabled
+   Pending Static EIDs Use On Initialization  : Enabled
+   Pending VDM Notification                   : Enabled
+   -------------------------------------------------------------------
+   Connector information                      
+   -------------------------------------------------------------------
+   Connector #0                               
+      Connector name                          : CN0
+      Connection Number                       : 0
+      Functional Mode                         : RAID (Hide RAW)
+      Connector Location                      : Internal
+      SAS Address                             : 5000000000000001
+
+
+   Connector #1                               
+      Connector name                          : CN1
+      Connection Number                       : 1
+      Functional Mode                         : RAID (Hide RAW)
+      Connector Location                      : Internal
+      SAS Address                             : 5000000000000002
+
+
+
+----------------------------------------------------------------------
+Array Information
+----------------------------------------------------------------------
+Array Number 0
+   Name                                       : A
+   Status                                     : Ok
+   Interface                                  : SATA SSD
+   Total Size                                 : 1831430 MB
+   Unused Size                                : 0 MB
+   Block Size                                 : 512 Bytes
+   Array Utilization                          : 100.00% Used, 0.00% Unused
+   Type                                       : Data
+   Transformation Status                      : Not Applicable
+   Spare Rebuild Mode                         : Dedicated
+   SSD I/O Bypass                             : Enabled
+   SED Encryption                             : Disabled
+--------------------------------------------------------
+   Array Logical Device Information
+--------------------------------------------------------
+   Logical ID                                 : Status (RAID, Interface, SizeMB) Name
+--------------------------------------------------------
+   Logical 0                                  : Optimal (1, Data, 915683 MB) Logical Drive 1
+--------------------------------------------------------
+   Array Physical Device Information
+--------------------------------------------------------
+   Device ID                                  : Availability (SizeMB, Protocol, Type, Connector ID, Location) Serial Number
+--------------------------------------------------------
+   Device 0                                   : Present (915715MB, SATA, SSD, Connector:0, Device:0) DISKSERIAL0001
+   Device 1                                   : Present (915715MB, SATA, SSD, Connector:0, Device:1) DISKSERIAL0002
+
+
+
+--------------------------------------------------------
+Logical device information
+--------------------------------------------------------
+Logical Device number 0
+   Logical Device name                        : Logical Drive 1
+   Disk Name                                  : /dev/sda (Disk0) (Bus: 1, Target: 0, Lun: 0)
+   Block Size of member drives                : 512 Bytes
+   Array                                      : 0
+   RAID level                                 : 1
+   Status of Logical Device                   : Optimal
+   Size                                       : 915683 MB
+   Stripe-unit size                           : 256 KB
+   Full Stripe Size                           : 256 KB
+   Interface Type                             : SATA SSD
+   Device Type                                : Data
+   Boot Type                                  : None
+   Heads                                      : 255
+   Sectors Per Track                          : 32
+   Cylinders                                  : 65535
+   Caching                                    : Disabled
+   Mount Points                               : /boot/efi 600 MB  Partition Number 1 /boot 1024 MB  Partition Number 2 
+   LD Acceleration Method                     : SSD IO Bypass
+   SED Encryption                             : Disabled
+   Volume Unique Identifier                   : 60000000000000000000000000000001
+--------------------------------------------------------
+   Array Physical Device Information
+--------------------------------------------------------
+   Device ID                                  : Availability (SizeMB, Protocol, Type, Connector ID, Location) Serial Number
+--------------------------------------------------------
+   Device 0                                   : Present (915715MB, SATA, SSD, Connector:0, Device:0) DISKSERIAL0001
+   Device 1                                   : Present (915715MB, SATA, SSD, Connector:0, Device:1) DISKSERIAL0002
+
+
+
+----------------------------------------------------------------------
+Physical Device information
+----------------------------------------------------------------------
+   Channel #0:
+      Device #0
+         Device is a Hard drive
+         State                                : Online
+         Drive has stale RIS data             : False
+         Block Size                           : 512 Bytes
+         Physical Block Size                  : 4K Bytes
+         Transfer Speed                       : SATA 6.0 Gb/s
+         Reported Channel,Device(T:L)         : 0,0(0:0)
+         Reported Location                    : Direct Attached, Slot 0(Connector 0:CN0)
+         Array                                : 0
+         Vendor                               : ATA
+         Model                                : SAMSUNG MZ7LH960HAJR-00005
+         Firmware                             : HXT7404Q
+         Serial number                        : DISKSERIAL0001
+         World-wide name                      : 5000000000000012
+         Reserved Size                        : 32768 KB
+         Used Size                            : 915683 MB
+         Unused Size                          : 0 MB
+         Total Size                           : 915715 MB
+         Write Cache                          : Disabled (write-through)
+         S.M.A.R.T.                           : No
+         S.M.A.R.T. warnings                  : 0
+         SSD                                  : Yes
+         NCQ supported                        : Supported
+         NCQ status                           : Enabled
+         Boot Type                            : None
+         Current Temperature                  : 26 deg C
+         Maximum Temperature                  : 38 deg C
+         Threshold Temperature                : 70 deg C
+         PHY Count                            : 1
+         Drive Configuration Type             : Data
+         Drive Exposed to OS                  : False
+         Sanitize Erase Support               : True
+         Sanitize Lock Freeze Support         : True
+         Sanitize Lock Anti-Freeze Support    : True
+         Sanitize Lock Setting                : None
+         Power On Hours                       : 39580
+         Usage Remaining                      : 96 percent
+         Estimated Life Remaining             : 39580 day(s)
+         SSD Smart Trip Wearout               : False
+         56 Day Warning Present               : False
+         Drive Unique ID                      : 0000000000000001
+         Drive SKU Number                     : Not Applicable
+         Drive Part Number                    : Not Applicable
+         Last Failure Reason                  : Hot Removed
+      ----------------------------------------------------------------
+      Device Phy Information                  
+      ----------------------------------------------------------------
+         Phy #0
+            Negotiated Physical Link Rate     : 6 Gbps 
+            Negotiated Logical Link Rate      : 6 Gbps 
+            Maximum Link Rate                 : 6 Gbps 
+
+      ----------------------------------------------------------------
+      Device Error Counters                   
+      ----------------------------------------------------------------
+         Aborted Commands                     : 0
+         Bad Target Errors                    : 0
+         Ecc Recovered Read Errors            : 0
+         Failed Read Recovers                 : 0
+         Failed Write Recovers                : 0
+         Format Errors                        : 0
+         Hardware Errors                      : 0
+         Hard Read Errors                     : 0
+         Hard Write Errors                    : 0
+         Hot Plug Count                       : 1
+         Media Failures                       : 0
+         Not Ready Errors                     : 0
+         Other Time Out Errors                : 0
+         Predictive Failures                  : 0
+         Retry Recovered Read Errors          : 0
+         Retry Recovered Write Errors         : 0
+         Scsi Bus Faults                      : 0
+         Sectors Reads                        : 30498294209
+         Sectors Written                      : 232779783923
+         Service Hours                        : 37023
+
+      Device #1
+         Device is a Hard drive
+         State                                : Online
+         Drive has stale RIS data             : False
+         Block Size                           : 512 Bytes
+         Physical Block Size                  : 4K Bytes
+         Transfer Speed                       : SATA 6.0 Gb/s
+         Reported Channel,Device(T:L)         : 0,1(1:0)
+         Reported Location                    : Direct Attached, Slot 1(Connector 0:CN0)
+         Array                                : 0
+         Vendor                               : ATA
+         Model                                : SAMSUNG MZ7LH960HAJR-00005
+         Firmware                             : HXT7904Q
+         Serial number                        : DISKSERIAL0002
+         World-wide name                      : 5000000000000014
+         Reserved Size                        : 32768 KB
+         Used Size                            : 915683 MB
+         Unused Size                          : 0 MB
+         Total Size                           : 915715 MB
+         Write Cache                          : Disabled (write-through)
+         S.M.A.R.T.                           : No
+         S.M.A.R.T. warnings                  : 0
+         SSD                                  : Yes
+         NCQ supported                        : Supported
+         NCQ status                           : Enabled
+         Boot Type                            : None
+         Current Temperature                  : 26 deg C
+         Maximum Temperature                  : 47 deg C
+         Threshold Temperature                : 70 deg C
+         PHY Count                            : 1
+         Drive Configuration Type             : Data
+         Drive Exposed to OS                  : False
+         Sanitize Erase Support               : True
+         Sanitize Lock Freeze Support         : True
+         Sanitize Lock Anti-Freeze Support    : True
+         Sanitize Lock Setting                : None
+         Power On Hours                       : 30131
+         Usage Remaining                      : 98 percent
+         Estimated Life Remaining             : 61517 day(s)
+         SSD Smart Trip Wearout               : False
+         56 Day Warning Present               : False
+         Drive Unique ID                      : 0000000000000002
+         Drive SKU Number                     : Not Applicable
+         Drive Part Number                    : Not Applicable
+         Last Failure Reason                  : No Failure
+      ----------------------------------------------------------------
+      Device Phy Information                  
+      ----------------------------------------------------------------
+         Phy #0
+            Negotiated Physical Link Rate     : 6 Gbps 
+            Negotiated Logical Link Rate      : 6 Gbps 
+            Maximum Link Rate                 : 6 Gbps 
+
+      ----------------------------------------------------------------
+      Device Error Counters                   
+      ----------------------------------------------------------------
+         Aborted Commands                     : 0
+         Bad Target Errors                    : 0
+         Ecc Recovered Read Errors            : 0
+         Failed Read Recovers                 : 0
+         Failed Write Recovers                : 0
+         Format Errors                        : 0
+         Hardware Errors                      : 0
+         Hard Read Errors                     : 0
+         Hard Write Errors                    : 0
+         Hot Plug Count                       : 0
+         Media Failures                       : 0
+         Not Ready Errors                     : 0
+         Other Time Out Errors                : 0
+         Predictive Failures                  : 0
+         Retry Recovered Read Errors          : 0
+         Retry Recovered Write Errors         : 0
+         Scsi Bus Faults                      : 0
+         Sectors Reads                        : 31905523640
+         Sectors Written                      : 229867254979
+         Service Hours                        : 29612
+
+   Channel #2:
+      Device #0
+         Device is an Enclosure Services Device
+         Reported Channel,Device(T:L)         : 2,0(0:0)
+         Enclosure ID                         : 0
+         Enclosure Logical Identifier         : 5000000000000003
+         Type                                 : SES2
+         Vendor                               : INSPUR  
+         Model                                : Virtual SGPIO
+         Firmware                             : 5.32
+         Status of Enclosure Services Device
+            Speaker status                    : Not Available
+
+
+----------------------------------------------------------------------
+maxCache information
+----------------------------------------------------------------------
+   No maxCache Array found
+
+
+Command completed successfully.

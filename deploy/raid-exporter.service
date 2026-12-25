@@ -1,0 +1,20 @@
+[Unit]
+Description=Hardware RAID Prometheus Exporter
+Documentation=https://github.com/devsongyang/raid-exporter
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+ExecStart=/usr/local/bin/raid-exporter \
+  --web.listen-address=0.0.0.0:9641 \
+  --collector.min-interval=45s \
+  --collector.timeout=30s
+Restart=always
+RestartSec=5
+# Read-only queries only; no mutating RAID operations are invoked.
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,37 @@
+Controllers found: 1
+--------------------------------------------------------
+Logical device information
+--------------------------------------------------------
+Logical Device number 0
+   Logical Device name                        : Logical Drive 1
+   Disk Name                                  : /dev/sda (Disk0) (Bus: 1, Target: 0, Lun: 0)
+   Block Size of member drives                : 512 Bytes
+   Array                                      : 0
+   RAID level                                 : 1
+   Status of Logical Device                   : Optimal
+   Size                                       : 915683 MB
+   Stripe-unit size                           : 256 KB
+   Full Stripe Size                           : 256 KB
+   Interface Type                             : SATA SSD
+   Device Type                                : Data
+   Boot Type                                  : None
+   Heads                                      : 255
+   Sectors Per Track                          : 32
+   Cylinders                                  : 65535
+   Caching                                    : Disabled
+   Mount Points                               : /boot/efi 600 MB  Partition Number 1 /boot 1024 MB  Partition Number 2 
+   LD Acceleration Method                     : SSD IO Bypass
+   SED Encryption                             : Disabled
+   Volume Unique Identifier                   : 60000000000000000000000000000001
+--------------------------------------------------------
+   Array Physical Device Information
+--------------------------------------------------------
+   Device ID                                  : Availability (SizeMB, Protocol, Type, Connector ID, Location) Serial Number
+--------------------------------------------------------
+   Device 0                                   : Present (915715MB, SATA, SSD, Connector:0, Device:0) DISKSERIAL0001
+   Device 1                                   : Present (915715MB, SATA, SSD, Connector:0, Device:1) DISKSERIAL0002
+
+
+
+
+Command completed successfully.

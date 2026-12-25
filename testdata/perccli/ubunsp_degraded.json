@@ -1,0 +1,69 @@
+{
+  "Controllers": [
+    {
+      "Command Status": {
+        "Controller": 0,
+        "Status": "Success"
+      },
+      "Response Data": {
+        "Basics": {
+          "Controller": 0,
+          "Model": "PERC H730P Mini",
+          "Serial Number": "CTRLNODE04"
+        },
+        "Version": {
+          "Firmware Version": "25.5.9.0001",
+          "Firmware Package Build": "25.5.9.0001"
+        },
+        "Status": {
+          "Controller Status": "Needs Attention",
+          "BBU Status": "Optimal"
+        },
+        "BBU_Info": {
+          "Status": "Optimal"
+        },
+        "VD LIST": [
+          {
+            "DG/VD": "0/0",
+            "TYPE": "RAID1",
+            "State": "Dgrd",
+            "Size": "558.375 GB"
+          }
+        ],
+        "PD LIST": [
+          {"EID:Slt": "32:0", "DID": 0, "State": "Onln", "DG": "0", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:1", "DID": 1, "State": "UBUnsp", "DG": "-", "Size": "0 KB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:2", "DID": 2, "State": "UGUnsp", "DG": "-", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:3", "DID": 3, "State": "Msng", "DG": "-", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:4", "DID": 4, "State": "UGood", "DG": "F", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:5", "DID": 5, "State": "JBOD", "DG": "-", "Size": "1.745 TB", "Intf": "SAS", "Med": "HDD", "Model": "ST2000NM0033", "Sp": "U"},
+          {"EID:Slt": "32:6", "DID": 6, "State": "GHS", "DG": "-", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:7", "DID": 7, "State": "DHS", "DG": "0", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:8", "DID": 8, "State": "Frgn", "DG": "F", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:9", "DID": 9, "State": "UGShld", "DG": "-", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:10", "DID": 10, "State": "CFShld", "DG": "0", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:11", "DID": 11, "State": "HSPShld", "DG": "-", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:12", "DID": 12, "State": "CBShld", "DG": "-", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:13", "DID": 13, "State": "Rbld", "DG": "0", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"},
+          {"EID:Slt": "32:14", "DID": 14, "State": "Cpybck", "DG": "0", "Size": "558.375 GB", "Intf": "SAS", "Med": "HDD", "Model": "AL15SEB060NY", "Sp": "U"}
+        ],
+        "Drive /c0/e32/s1 - Detailed Information": {
+          "Drive /c0/e32/s1 Device attributes": {
+            "SN": "W4A0UBUNSP01",
+            "Manufacturer Id": "TOSHIBA",
+            "Model Number": "AL15SEB060NY",
+            "Raw size": "558.911 GB [0x45dd2fb0 Sectors]",
+            "Coerced size": "558.375 GB [0x45c00000 Sectors]"
+          }
+        },
+        "Drive /c0/e32/s12 - Detailed Information": {
+          "Drive /c0/e32/s12 Device attributes": {
+            "SN": "W4A0CBSHLD12",
+            "Manufacturer Id": "TOSHIBA",
+            "Model Number": "AL15SEB060NY"
+          }
+        }
+      }
+    }
+  ]
+}

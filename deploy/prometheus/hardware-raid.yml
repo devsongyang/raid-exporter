@@ -1,0 +1,46 @@
+groups:
+  - name: hardware-raid
+    rules:
+      - alert: HardwareRAIDVirtualDiskDegraded
+        expr: raid_virtual_disk_degraded == 1
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "RAID virtual disk degraded on {{ $labels.instance }}"
+          description: "Controller {{ $labels.controller }} DG {{ $labels.dg }} VD {{ $labels.vd }} is degraded (tool={{ $labels.tool }})."
+
+      - alert: HardwareRAIDVirtualDiskOffline
+        expr: raid_virtual_disk_offline == 1
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "RAID virtual disk offline on {{ $labels.instance }}"
+          description: "Controller {{ $labels.controller }} DG {{ $labels.dg }} VD {{ $labels.vd }} is offline/failed (tool={{ $labels.tool }})."
+
+      # Value stays 1. raid_physical_disk_info is always 1, so multiplying
+      # copies model, serial, and size onto the firing series without turning
+      # the alert value into raid_physical_disk_size_bytes. size is the vendor
+      # size string ("0 KB" stays "0 KB"). serial is empty when the CLI omits it.
+      #
+      # on() must include instance and job. Many hosts share
+      # controller/enclosure/slot/tool, and matching only those four labels is
+      # many-to-many: Prometheus refuses to evaluate the rule.
+      - alert: HardwareRAIDPhysicalDiskFailed
+        expr: (raid_physical_disk_failed == 1) * on(instance, job, controller, enclosure, slot, tool) group_left(model, serial, size) raid_physical_disk_info
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "RAID physical disk failed on {{ $labels.instance }}"
+          description: "Controller {{ $labels.controller }} enclosure {{ $labels.enclosure }} slot {{ $labels.slot }} model={{ $labels.model }} serial={{ $labels.serial }} size={{ $labels.size }} is failed or unusable (tool={{ $labels.tool }}). Includes perccli UBad, Offln, Failed, UBUnsp (UBad Unsupported), UGUnsp, Foreign/Frgn, and shielded states (UGShld, CFShld, HSPShld, CBShld). JBOD, UGood, and hot spares do not match. Raw state is on raid_physical_disk_info."
+
+      - alert: HardwareRAIDPhysicalDiskMissing
+        expr: (raid_physical_disk_missing == 1) * on(instance, job, controller, enclosure, slot, tool) group_left(model, serial, size) raid_physical_disk_info
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "RAID physical disk missing on {{ $labels.instance }}"
+          description: "Controller {{ $labels.controller }} enclosure {{ $labels.enclosure }} slot {{ $labels.slot }} model={{ $labels.model }} serial={{ $labels.serial }} size={{ $labels.size }} is missing (tool={{ $labels.tool }}). perccli reports this as Miss, Msng, or Missing."

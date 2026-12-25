@@ -1,0 +1,39 @@
+{
+  "Controllers": [
+    {
+      "Command Status": {"Controller": 0, "Status": "Success"},
+      "Response Data": {
+        "Basics": {"Controller": 0, "Model": "AVAGO MegaRAID SAS 9361-8i", "Serial Number": "CTRLSN9361"},
+        "Version": {"Firmware Version": "4.680.00-8290", "Firmware Package Build": "24.21.0-0036"},
+        "Status": {"Controller Status": "Needs Attention", "BBU Status": "Optimal"},
+        "BBU_Info": {"Status": "Optimal"},
+        "VD LIST": [
+          {"DG/VD": "0/0", "TYPE": "RAID1", "State": "Optl", "Size": "446.625 GB"},
+          {"DG/VD": "1/1", "TYPE": "RAID5", "State": "Dgrd", "Size": "10.924 TB"},
+          {"DG/VD": "2/2", "TYPE": "RAID0", "State": "OfLn", "Size": "1.745 TB"}
+        ],
+        "PD LIST": [
+          {"EID:Slt": "252:0", "State": "Onln", "Med": "SSD", "Size": "446.625 GB", "Model": "SAMSUNG MZ7LM480"},
+          {"EID:Slt": "252:1", "State": "Onln", "Med": "SSD", "Size": "446.625 GB", "Model": "SAMSUNG MZ7LM480"},
+          {"EID:Slt": "252:2", "State": "UBad", "Med": "HDD", "Size": "1.745 TB", "Model": "ST2000NM0033"},
+          {"EID:Slt": "252:3", "State": "Miss", "Med": "HDD", "Size": "1.745 TB", "Model": "ST2000NM0043"},
+          {"EID:Slt": "252:4", "State": "Rbld", "Med": "HDD", "Size": "1.745 TB", "Model": "ST2000NM0033"}
+        ],
+        "Drive /c0/e252/s2 - Detailed Information": {
+          "Drive /c0/e252/s2 Device attributes": {
+            "SN": "Z4Z0UBAD02",
+            "Manufacturer Id": "SEAGATE",
+            "Model Number": "ST2000NM0033",
+            "Raw size": "1.819 TB [0xe8e088b0 Sectors]"
+          }
+        },
+        "Drive /c0/e252/s0 - Detailed Information": {
+          "Drive /c0/e252/s0 Device attributes": {
+            "SN": "S3E0SSD000",
+            "Model Number": "SAMSUNG MZ7LM480HCHP-00005"
+          }
+        }
+      }
+    }
+  ]
+}

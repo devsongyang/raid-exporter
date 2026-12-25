@@ -1,0 +1,48 @@
+{
+  "Controllers": [
+    {
+      "Command Status": {
+        "Controller": 0,
+        "Status": "Success"
+      },
+      "Response Data": {
+        "Basics": {
+          "Controller": 0,
+          "Model": "PERC H730 Mini",
+          "Serial Number": "ABC123"
+        },
+        "Version": {
+          "Firmware Version": "25.5.5.0005",
+          "Firmware Package Build": "25.5.5.0005"
+        },
+        "Status": {
+          "Controller Status": "Optimal",
+          "BBU Status": "Optimal"
+        },
+        "BBU_Info": {
+          "Status": "Optimal"
+        },
+        "VD LIST": [
+          {
+            "DG/VD": "0/0",
+            "TYPE": "RAID1",
+            "State": "Optl",
+            "Size": "558.375 GB"
+          },
+          {
+            "DG/VD": "1/1",
+            "TYPE": "RAID1",
+            "State": "Optl",
+            "Size": "5.457 TB"
+          }
+        ],
+        "PD LIST": [
+          {"EID:Slt": "32:0", "State": "Onln", "Med": "HDD", "Size": "558.375 GB"},
+          {"EID:Slt": "32:1", "State": "Onln", "Med": "HDD", "Size": "558.375 GB"},
+          {"EID:Slt": "32:2", "State": "Onln", "Med": "HDD", "Size": "5.457 TB"},
+          {"EID:Slt": "32:3", "State": "Onln", "Med": "HDD", "Size": "5.457 TB"}
+        ]
+      }
+    }
+  ]
+}
